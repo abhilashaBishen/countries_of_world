@@ -1,7 +1,7 @@
-/* eslint-disable*/
 import { useContext, useEffect, useRef, useState } from "react";
 import CountryCard from "./CountryCard";
-import { CountryContext } from "./context/CountryContext";
+import { CountryContext } from "../context/CountryContext";
+
 export default function CountriesOfTheWorldApp() {
 	const [currency_code, setCurrency_code] = useState("");
 	const [error, setError] = useState("");
