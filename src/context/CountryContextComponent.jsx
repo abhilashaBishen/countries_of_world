@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { CountryContext } from "./CountryContext";
+
 export default function CountryContextComponent({ children }) {
 	const [searchHistory, setSearchHistory] = useState([]);
 	const [favCountries, setFavCountries] = useState([]);
+	
 	const addToSearchHistory = (searchTerm) => {
 		setSearchHistory((prev) => {
 			const newHistory = [searchTerm, ...prev];
