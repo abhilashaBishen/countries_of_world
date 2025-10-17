@@ -1,6 +1,6 @@
 // import { useState } from "react";
 import { useContext } from "react";
-import { CountryContext } from "./context/CountryContext";
+import { CountryContext } from "../context/CountryContext";
 export default function CountryCard({ country }) {
 	const { favCountries, addFavCountries } = useContext(CountryContext);
 	const faviorates = favCountries.map((fav) => fav.name.common);

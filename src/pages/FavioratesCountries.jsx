@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import CountryCard from "../CountryCard";
+import CountryCard from "../components/CountryCard";
 import { CountryContext } from "../context/CountryContext";
 
 export default function FavioratesCountries() {
